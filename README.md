@@ -20,6 +20,8 @@
 - **手动预热：** 可批量执行已配置的短代码，并提示未注册的短代码。
 - **安全写入：** 通过临时文件写入并重命名为正式缓存文件，降低并发写入时读到不完整文件的风险。
 
+<img width="1617" height="1712" alt="image" src="https://github.com/user-attachments/assets/f0825d9b-6a1b-412d-b15e-3517d5c59790" />
+
 ### 安装
 
 1. 下载本仓库或在 GitHub Releases 中下载插件 ZIP。
